@@ -1,5 +1,3 @@
-# Tempus.xyz API Documentation
-
 > The most complete documentation - info sourced from [personal use](https://github.com/TheRealHona/TempusHub/blob/master/src/TempusHubBlazor/Data/TempusDataService.cs), Jayess, [limited documentation](https://tempus-apidocs.readthedocs.io/en/latest/), and [tempus.xyz source code](https://github.com/jsza/tempus-website)
 
 ## Data Type Definitions
