@@ -19,7 +19,7 @@ The use of `T` means that it is a generic, and is a stand in for all types
 
 ### Additional Data Type notes
 
-* For Dates, the value is stored as a `double` - in milliseconds since the (Unix epoch)[https://www.epochconverter.com/]
+* For Dates, the value is stored as a `double` - in milliseconds since the [Unix epoch](https://www.epochconverter.com/)
 * For Durations, the value is stored as a `double` - in milliseconds
 * For Class information as a number, 3 => Soldier, and 4 => Demoman
 
