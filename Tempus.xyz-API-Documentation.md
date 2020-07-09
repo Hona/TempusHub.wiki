@@ -46,7 +46,7 @@ The use of `T` means that it is a generic, and is a stand in for all types
 
 ```/search/playersAndMaps/{query}```
 
-[Model](https://github.com/TheRealHona/TempusHub/blob/master/src/TempusHubBlazor/Models/Tempus/Responses/RecentActivityModel.cs)
+[Model](https://github.com/TheRealHona/TempusHub/blob/master/src/TempusHubBlazor/Models/Tempus/Responses/PlayerMapSearchResult.cs)
 
 ---
 
